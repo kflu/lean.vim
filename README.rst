@@ -10,14 +10,36 @@ Plain regex, no dependencies. Pair it with an LSP client (e.g. ``vim-lsp`` +
 Install
 =======
 
-Needs Vim 8.0+ with ``+syntax``. With `vim-plug
-<https://github.com/junegunn/vim-plug>`_::
+Needs Vim 8.0+ with ``+syntax``. Use your plugin manager of choice.
 
-   Plug '<owner>/lean.vim'      " or a local path: Plug '~/src/lean.vim'
+`vim-plug <https://github.com/junegunn/vim-plug>`_::
 
-Or with Vim packages::
+   Plug 'kflu/lean.vim'
 
-   git clone <repository-url> ~/.vim/pack/plugins/start/lean.vim
+`Vundle <https://github.com/VundleVim/Vundle.vim>`_::
+
+   Plugin 'kflu/lean.vim'
+
+`dein.vim <https://github.com/Shougo/dein.vim>`_::
+
+   call dein#add('kflu/lean.vim')
+
+`minpac <https://github.com/k-takata/minpac>`_::
+
+   call minpac#add('kflu/lean.vim')
+
+`Pathogen <https://github.com/tpope/vim-pathogen>`_::
+
+   git clone https://github.com/kflu/lean.vim ~/.vim/bundle/lean.vim
+
+Vim's built-in packages (``:help packages``)::
+
+   git clone https://github.com/kflu/lean.vim ~/.vim/pack/plugins/start/lean.vim
+
+Neovim users can use the same repository with `lazy.nvim
+<https://github.com/folke/lazy.nvim>`_ (``{ 'kflu/lean.vim' }``) or
+`packer.nvim <https://github.com/wbthomason/packer.nvim>`_
+(``use 'kflu/lean.vim'``).
 
 Make sure ``filetype plugin on`` and ``syntax on`` are set.
 
